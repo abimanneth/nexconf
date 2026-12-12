@@ -100,10 +100,10 @@ nexconf/
 ├── 📁 specification/
 │   └── SPECIFICATION.md
 │
-├── 📁 nexconf-core/
+├── 📁 core/
 │   └── README.md
 │
-├── 📁 nexconf-spring-boot/
+├── 📁 spring-boot/
 │   └── README.md
 │
 ├── 📁 examples/
@@ -123,8 +123,8 @@ nexconf/
 | Module | Responsibility |
 |---|---|
 | `specification` | Format specification and design decisions |
-| `nexconf-core` | Parser, model, resolver and validator |
-| `nexconf-spring-boot` | Planned Spring Boot integration |
+| `core` | Parser, model, resolver and validator |
+| `spring-boot` | Planned Spring Boot integration |
 | `examples` | Sample NEXCONF configuration files |
 | `documentation` | Guides, design notes and decisions |
 
